@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FacilComanda</string>
+    <string name="api_base_url">https://facilcomanda-be-production.up.railway.app/</string>
+</resources>

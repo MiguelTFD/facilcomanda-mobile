@@ -1,0 +1,16 @@
+<resources>
+    <color name="fc_blue_dark">#162456</color>
+    <color name="fc_blue">#1C398E</color>
+    <color name="fc_blue_active">#155DFC</color>
+    <color name="fc_blue_text">#9AAEDC</color>
+    <color name="fc_green">#7CCF00</color>
+    <color name="fc_green_dark">#497D00</color>
+    <color name="fc_red">#E7000B</color>
+    <color name="fc_red_dark">#B91C1C</color>
+    <color name="fc_surface">#F4F7F6</color>
+    <color name="fc_text">#111827</color>
+    <color name="fc_muted">#64748B</color>
+    <color name="fc_light_blue">#BEDBFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

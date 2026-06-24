@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.FacilComanda" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/fc_blue_dark</item>
+        <item name="android:navigationBarColor">@color/fc_blue_dark</item>
+        <item name="android:colorAccent">@color/fc_blue_active</item>
+    </style>
+</resources>

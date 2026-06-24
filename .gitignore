@@ -1,0 +1,29 @@
+# Gradle files
+.gradle/
+build/
+/*/build/
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# Local configuration
+local.properties
+
+# Kotlin/KSP specific
+.kotlin/
+
+# Android Studio captures
+captures/
+
+# External native build
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
